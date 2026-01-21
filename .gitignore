@@ -1,0 +1,7 @@
+build/
+ninja-build/
+*.o
+*.a
+*.exe
+CMakeCache.txt
+CMakeFiles/
